@@ -6,12 +6,12 @@ Em um retrato com os amigos, pode-se inserir uma mensagem bonita sobre valor da 
 
 Essas mensagens bonitas possui a intenção de mostrar para esse grupo de família ou de amigos que nos importamos com eles , que queremos que eles fiquem constantemente muito e também demonstra nosso carinho e espanto, principalmente no que concede a pessoas que não estão tão próximas em corpo da gente e que desejamos constantemente bem mesmo assim.
 
-Site Oficial: 	https://mensagem.inf.br/frases-bonitas-guia-completo/</br>
-Facebook: 	https://www.facebook.com/Umas-frase-mto-loca-1051854081635921/</br>
-Instagram:	https://www.instagram.com/emilynhagomcarva/</br>
-Twitter:	https://twitter.com/EmillyGomesCar1</br>
-Youtube: 	https://www.youtube.com/watch?v=eloG0eS8l1k&feature=youtu.be</br>
-Google Plus: 	https://plus.google.com/collection/4hG-XF</br>
-Tumblr: 	https://kawaiiarbiterwizard.tumblr.com/</br>
-Flickr: 	https://www.flickr.com/photos/159113982@N07/43645582364/in/dateposted-public/</br>
-Pintrest: 	https://br.pinterest.com/emilynhagomcarva/</br>
+Site Oficial: 	https://mensagem.inf.br/frases-bonitas-guia-completo/<br/>
+Facebook: 	https://www.facebook.com/Umas-frase-mto-loca-1051854081635921/<br/>
+Instagram:	https://www.instagram.com/emilynhagomcarva/<br/>
+Twitter:	https://twitter.com/EmillyGomesCar1<br/>
+Youtube: 	https://www.youtube.com/watch?v=eloG0eS8l1k&feature=youtu.be<br/>
+Google Plus: 	https://plus.google.com/collection/4hG-XF<br/>
+Tumblr: 	https://kawaiiarbiterwizard.tumblr.com/<br/>
+Flickr: 	https://www.flickr.com/photos/159113982@N07/43645582364/in/dateposted-public/<br/>
+Pintrest: 	https://br.pinterest.com/emilynhagomcarva/<br/>
